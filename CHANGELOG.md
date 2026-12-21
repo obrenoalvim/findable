@@ -7,6 +7,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 ## [Unreleased]
 
 - Clarify that editing an existing `robots.txt`, `sitemap.xml`, or `llms.txt` is a sensitive change, not a safe one
+- Add `alt` text only when its description is verifiable (image, caption, file name, or nearby copy); otherwise queue the image in `TODO SEO.md`
+- Create `SEO.md` or `FINDABLE.md` only when absent; editing one the skill did not write is a sensitive change
 - Drop hardcoded years from example research queries so they don't go stale
 - Document optional fallback to the `web` skill when a research source is blocked, paywalled, or empty
 

@@ -76,8 +76,8 @@ Apply without asking when the change is purely additive and cannot break existin
 - Adding JSON-LD structured data blocks
 - Adding `<link rel="canonical">` tags
 - Creating `humans.txt`
-- Adding `alt` text to images that have none
-- Creating documentation files: `SEO.md`, `FINDABLE.md`
+- Adding `alt` text to images that have none, only when the description comes from something verifiable: the image itself (when it can be viewed), its caption, its file name, or the copy next to it. Without any of those, do not guess: list the image in `TODO SEO.md` instead. Purely decorative images get `alt=""`
+- Creating `SEO.md` or `FINDABLE.md`, only when the file does not exist. Each one lists what was applied, where, and the source URL of each decision
 
 ---
 
@@ -93,6 +93,7 @@ Sensitive change examples:
 - Changing meta tags that were deliberately set
 - Restructuring content or pages
 - Editing an existing `robots.txt`, `sitemap.xml`, or `llms.txt` — the safe-change list above only covers creating these when absent; once one exists, treat any edit to it as sensitive
+- Editing an existing `SEO.md` or `FINDABLE.md` that the skill did not write
 - Any change where the right answer depends on the specific stack
 
 ### TODO SEO.md format
