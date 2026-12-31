@@ -15,6 +15,8 @@ It searches current best practices, applies the safe fixes, and queues the rest 
 
 [What it does](#what-it-does) · [Quick start](#quick-start) · [Example](#example) · [Coverage](#coverage) · [Install](#install) · [FAQ](#faq)
 
+<img src=".github/social-preview.png" alt="findable: Get your project found online." width="860">
+
 </div>
 
 ---

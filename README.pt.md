@@ -15,6 +15,8 @@ Ele pesquisa as boas práticas atuais, aplica as correções seguras e fila o re
 
 [O que faz](#o-que-faz) · [Início rápido](#início-rápido) · [Exemplo](#exemplo) · [Cobertura](#cobertura) · [Instalação](#instalação) · [Perguntas frequentes](#perguntas-frequentes)
 
+<img src=".github/social-preview.png" alt="findable: Get your project found online." width="860">
+
 </div>
 
 ---
