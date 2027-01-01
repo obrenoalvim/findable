@@ -15,6 +15,8 @@ Busca las buenas prácticas actuales, aplica las correcciones seguras y deja el 
 
 [Qué hace](#qué-hace) · [Inicio rápido](#inicio-rápido) · [Ejemplo](#ejemplo) · [Cobertura](#cobertura) · [Instalación](#instalación) · [Preguntas frecuentes](#preguntas-frecuentes)
 
+<img src=".github/social-preview.png" alt="findable: Get your project found online." width="860">
+
 </div>
 
 ---
